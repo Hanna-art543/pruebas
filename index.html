@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alguien a quien extraño</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1 id="tituloPrincipal">Alguien a quien extraño</h1>
+        <p>Por: Ana Miranda Lopinta</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Cómo empezó</a></li>
+            <li><a href="#pequeñasCosas">Pequeñas cosas</a></li>
+            <li><a href="#silencio">Lo que nunca dije</a></li>
+            <li><a href="#lugares">Los lugares</a></li>
+            <li><a href="#playlist">Playlist</a></li>
+            <li><a href="#aceptacion">Lo que queda</a></li>
+            <li><a href="#final">Final</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="inicio">
+            <h2>Cómo empezó</h2>
+            <p>Todo comenzó con una amistad que se convirtió en algo más. Nos conocimos en la universidad, compartíamos
+                clases y risas. Nunca imaginé que esa conexión tan especial se convertiría en un recuerdo tan doloroso.
+            </p>
+            <p>Recuerdo nuestra primera salida, estabamos nerviosos, fue un día muy feliz para mí, admito que me
+                gustabas mucho por cómo eras tan increíble.</p>
+            <p>Tenías una luz tan brillante que no quería perder. Me sorprendió y me hizo muy feliz que fuera
+                correspondido, realmente me hiciste muy feliz.</p>
+            <p>Cada salida, cada detalle cada cosa que hacías me hacía feliz. Me gustaba que estuvieras para mí, que
+                sonrieras, tus locuras, como te ponías a bailar jsjsj me encantaba.</p>
+            <img src="assets/images/los-dos-juntos.png" alt="los dos juntos">
+            <p>Aún te recuerdo todo esponjado el día de la RENIEC jsjs pero aún asi me acompañaste y fue un dia que no
+                quería que terminará, realmente me sentí segura y con ganas de hacer muchas locuras. Te veías muy lindo
+                ese día.</p>
+            <img src="assets/images/lindo.png" alt="Foto de la cola en la RENIEC">
+            <p>Me gustaba tu carita de niño todo lindo y obediente jsjsjs, tan lindo mmm jsjjs.</p>
+        </section>
+        <section id="pequeñasCosas">
+            <h2>Pequeñas cosas</h2>
+            <p>Extraño las pequeñas cosas que solíamos hacer juntos: las caminatas por el parque, las charlas
+                interminables, las canciones que solo nosotros entendíamos. Esas pequeñas cosas que ahora parecen tan
+                grandes en mi memoria.</p>
+
+            <div class="memory-grid">
+
+                <div class="memory-card"
+                    onclick="openModal(
+                'Tu risa',
+                'Todavía recuerdo cómo sonaba tu risa cuando estabas realmente feliz. Era imposible no sonreír contigo.')">
+
+                    <h2>Tu risa</h2>
+                    <span>Un sonido que aún extraño.</span>
+                </div>
+
+                <div class="memory-card" onclick="openModal(
+                'Los audios',
+                'A veces vuelvo a escuchar tu voz solo para sentir que por unos segundos todavía estás aquí.')">
+
+                    <h2>Los audios</h2>
+                    <span>La forma en que decías mi nombre.</span>
+                </div>
+
+                <div class="memory-card" onclick="openModal(
+                'Las madrugadas',
+                'Las conversaciones a las 3 AM parecían eternas. Nunca pensé que terminarían siendo recuerdos.')">
+
+                    <h2>Las madrugadas</h2>
+                    <span>Horas que ya no regresan.</span>
+                </div>
+
+                <div class="memory-card" onclick="openModal(
+                'Canciones',
+                'Ahora ciertas canciones suenan distinto. Como si llevaran tu nombre escondido entre las notas.')">
+
+                    <h2>Canciones</h2>
+                    <span>Melodías llenas de ti.</span>
+                </div>
+
+                <div class="memory-card" onclick="openModal(
+                'Mensajes borrados',
+                'Nunca sabrás todo lo que escribí y nunca envié.')">
+
+                    <h2>Mensajes borrados</h2>
+                    <span>Palabras que se quedaron conmigo.</span>
+                </div>
+
+                <div class="memory-card" onclick="openModal(
+                'Silencios cómodos',
+                'Contigo aprendí que el silencio también podía sentirse como hogar.')">
+
+                    <h2>Silencios cómodos</h2>
+                    <span>Donde no hacía falta hablar.</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- MODAL -->
+
+        <div class="modal" id="modal">
+
+            <div class="modal-content">
+
+                <span class="close-btn" onclick="closeModal()">✕</span>
+
+                <h2 id="modalTitle"></h2>
+
+                <p id="modalText"></p>
+
+            </div>
+
+        </div>
+        </section>
+        <section id="silencio">
+            <h2>Lo que nunca dije</h2>
+            <p>Hay tantas cosas que nunca dije, palabras que quedaron atrapadas en mi garganta. Me arrepiento de no
+                haber expresado lo que sentía, de no haber aprovechado cada momento para decir lo importante que era
+                para mí.</p>
+        </section>
+        <section id="lugares">
+            <h2>Los lugares</h2>
+            <p>Los lugares que solíamos frecuentar ahora están llenos de recuerdos. Cada rincón me recuerda a él, a
+                nosotros. Es difícil caminar por esos lugares sin sentir su ausencia tan profundamente.</p>
+        </section>
+        <section id="playlist">
+            <h2>Playlist</h2>
+            <p>He creado una playlist con las canciones que me recuerdan a él. Cada canción es un viaje a esos momentos
+                compartidos, a esa conexión que teníamos. Escuchar esa música es a la vez doloroso y reconfortante.</p>
+        </section>
+        <section id="aceptacion">
+            <h2>Lo que queda</h2>
+            <p>A pesar del dolor, he aprendido a aceptar lo que fue y lo que ya no es. He encontrado la fuerza para
+                seguir adelante, para recordar con cariño y no con tristeza. Lo que queda es el amor que compartimos,
+                aunque ya no estemos juntos.</p>
+        </section>
+        <section id="final">
+            <h2>Final</h2>
+            <p>Alguien a quien extraño siempre tendrá un lugar especial en mi corazón. Aunque ya no esté aquí, su
+                recuerdo vive en mí, en cada pensamiento, en cada emoción. Y aunque duela, sé que ese amor fue real y
+                eso es lo que importa.</p>
+        </section>
+    </main>
+</body>
+
+</html>
